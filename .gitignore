@@ -1,0 +1,20 @@
+# Binaries & build outputs
+bin/
+dist/
+build/
+web/dist/
+web/node_modules/
+*.exe
+*.out
+*.test
+
+# Environment & local secrets
+.env
+.env.local
+*.local
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
